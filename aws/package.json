@@ -1,0 +1,17 @@
+{
+  "name": "rimac-hackathon-lambdas",
+  "version": "1.0.0",
+  "description": "AWS Lambda functions for Rimac Hackathon",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "pg": "^8.11.3",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "aws-sdk": "^2.1500.0",
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "zod": "^3.22.4"
+  }
+}

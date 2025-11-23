@@ -1,0 +1,5 @@
+{
+  "name": "Anatomía 3D IA",
+  "description": "Explorador interactivo del cuerpo humano en 3D. Haz clic en las partes del cuerpo para identificarlas y obtener información detallada generada por Gemini AI.",
+  "requestFramePermissions": []
+}

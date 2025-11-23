@@ -1,0 +1,21 @@
+{
+  "name": "claude-langchain-proxy",
+  "version": "1.0.0",
+  "description": "AWS Lambda proxy for Claude with LangChain state management",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent-runtime": "^3.0.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@langchain/community": "^1.0.4",
+    "langchain": "^1.0.6",
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-lambda": "^3.938.0",
+    "archiver": "^7.0.1"
+  }
+}

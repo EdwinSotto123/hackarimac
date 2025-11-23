@@ -1,0 +1,9 @@
+{
+  "name": "claude-proxy-lambda",
+  "version": "1.0.0",
+  "description": "Lambda proxy para Claude Bedrock",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.600.0"
+  }
+}
